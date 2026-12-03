@@ -1,0 +1,19 @@
+{
+  "identifier": "default",
+  "description": "Default capability set for AI Learning Coordinator",
+  "windows": ["*"],
+  "permissions": [
+    "core:default",
+    "shell:allow-open",
+    "dialog:default",
+    "fs:read-home",
+    "fs:write-home",
+    "fs:read-user-data",
+    "fs:write-user-data",
+    "fs:read-app-data",
+    "fs:write-app-data",
+    "path:default",
+    "process:default"
+  ],
+  "capabilities": []
+}
